@@ -22,7 +22,6 @@ https://qr-code-card-swart.vercel.app/
 The goal of this project was to practice:
 
 * Centering elements on the screen
-* Creating reusable UI card components
 * Working with typography and spacing
 * Styling images inside components
 * Building a clean and minimal UI
