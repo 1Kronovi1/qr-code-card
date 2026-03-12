@@ -5,7 +5,7 @@ This project was built to practice **HTML and CSS fundamentals**, focusing on la
 
 ## 📸 Preview
 
-![Project Preview](./preview.png)
+<img width="933" height="704" alt="image" src="https://github.com/user-attachments/assets/e6377ad4-a423-47d0-962f-4fca67b55d80" />
 
 ## 🔗 Live Demo
 
