@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    * {
+      font-family: "Outfit";
+
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+
+    img {
+      width: 200px;
+      border-radius: 5px;
+    }
+
+    body  {
+      background-color: hsl(212, 45%, 89%);
+      height: 100vh;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 13px 13px 25px 13px;
+
+      width: fit-content;
+      background-color: hsl(0, 0%, 100%);
+
+      border-radius: 10px;
+      box-shadow: rgba(0, 0, 0, 0.07) 0px 5px 15px 0px;
+    }
+
+    .card-text {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .title {
+      font-size: 15px;
+      color: hsl(218, 44%, 22%);
+      width: 200px;
+      text-align: center;
+    }
+
+    .text {
+      font-size: 13px;
+      color: hsl(216, 15%, 48%);
+      width: 200px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!--
+  
+
+  
+  -->
+  
+  <div class="card">
+    <img src="images/image-qr-code.png" alt="">
+    <div class="card-text">
+      <h1  class="title">
+        Improve your front-end skills by building projects 
+      </h1>
+
+      <p class="text">
+        Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
+      </p>
+    </div>
+  </div>
+</body>
+</html>
